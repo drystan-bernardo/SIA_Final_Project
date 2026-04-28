@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Cloud Boys Website - Team Project Showcase">
+  <meta name="keywords" content="Cloud Boys, Team Project, Web Development">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Boys Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" href="./images/favicon.ico">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+  <aside class="custom-sidebar">
+    <div class="sidebar-header">
+      <h2 class="title is-4 has-text-white mb-0">Cloud Boys</h2>
+    </div>
+    <div class="sidebar-menu">
+      <a class="sidebar-item is-active" href="#team">
+        <span class="icon"><i class="fas fa-users"></i></span> Our Team
+      </a>
+      <a class="sidebar-item" href="#overview">
+        <span class="icon"><i class="fas fa-bullseye"></i></span> Overview & Goals
+      </a>
+      <a class="sidebar-item" href="#architecture">
+        <span class="icon"><i class="fas fa-network-wired"></i></span> System Architecture
+      </a>
+      <a class="sidebar-item" href="#diagrams">
+        <span class="icon"><i class="fas fa-project-diagram"></i></span> Diagrams
+      </a>
+      <a class="sidebar-item" href="#schema">
+        <span class="icon"><i class="fas fa-database"></i></span> DB Schema
+      </a>
+      <a class="sidebar-item" href="#updates">
+        <span class="icon"><i class="fas fa-newspaper"></i></span> Latest Updates
+      </a>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <section class="hero is-primary">
+      <div class="hero-body">
+        <div class="container has-text-centered">
+          <h1 class="title is-1">Cloud Boys</h1>
+          <h2 class="subtitle">Innovative Cloud-Based Solutions</h2>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section tab-pane">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered">Team Profile</h2>
+        <h3 class="subtitle has-text-centered">Meet the Cloud Boys Team</h3>
+
+        <div class="columns is-multiline">
+          <!-- Team members -->
+          <div class="column is-one-quarter">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="./images/andrik.jpg" alt="Andrik Brenth Canlas">
+                </figure>
+              </div>
+              <div class="card-content">
+                <div class="media">
+                  <div class="media-content">
+                    <p class="title is-4">Andrik Brenth Canlas</p>
+                    <p class="subtitle is-6">Project Coordinator</p>
+                  </div>
+                </div>
+                <div class="content">
+                  Passionate about leading innovative projects and coordinating team efforts to achieve project goals.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-quarter">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="./images/drystan.jpg" alt="Drystan Bernardo">
+                </figure>
+              </div>
+              <div class="card-content">
+                <div class="media">
+                  <div class="media-content">
+                    <p class="title is-4">Drystan Bernardo</p>
+                    <p class="subtitle is-6">Backend Developer</p>
+                  </div>
+                </div>
+                <div class="content">
+                  Skilled backend developer focused on building robust server-side applications and APIs.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-quarter">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="./images/mark.jpg" alt="Mark Laurence Santos">
+                </figure>
+              </div>
+              <div class="card-content">
+                <div class="media">
+                  <div class="media-content">
+                    <p class="title is-4">Mark Laurence Santos</p>
+                    <p class="subtitle is-6">Integration Specialist</p>
+                  </div>
+                </div>
+                <div class="content">
+                  Integration specialist ensuring seamless connectivity between systems and components.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-quarter">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="./images/reighfer.jpg" alt="Reighfer Bondoc">
+                </figure>
+              </div>
+              <div class="card-content">
+                <div class="media">
+                  <div class="media-content">
+                    <p class="title is-4">Reighfer Bondoc</p>
+                    <p class="subtitle is-6">Database Administrator</p>
+                  </div>
+                </div>
+                <div class="content">
+                  Database administrator dedicated to maintaining data integrity and optimizing database performance.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section tab-pane" style="display: none;">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered">Project Overview</h2>
+
+        <div class="content">
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="title is-3 has-text-primary"><span class="icon mr-2"><i class="fas fa-tag"></i></span>Project
+              Title</h3>
+            <p class="is-size-5"><strong>Project BARANGAY-SYNC:</strong> An API-Driven Resident Information & Automated
+              Notification System</p>
+          </div>
+
+          <div class="columns is-multiline mb-6">
+            <div class="column is-12">
+              <h4 class="title is-4 mb-4"><span class="icon has-text-info mr-2"><i
+                    class="fas fa-info-circle"></i></span>Brief Project Description</h4>
+            </div>
+            <div class="column is-6">
+              <article class="message is-danger">
+                <div class="message-header">
+                  <p><i class="fas fa-exclamation-triangle mr-2"></i> The Problem</p>
+                </div>
+                <div class="message-body" style="height: 100%;">
+                  Traditional barangay registration often lacks immediate feedback and real-time data validation.
+                  Residents are often left wondering if their submissions were received, while staff struggle with
+                  manual data entry and unverified information.
+                </div>
+              </article>
+            </div>
+            <div class="column is-6">
+              <article class="message is-success">
+                <div class="message-header">
+                  <p><i class="fas fa-lightbulb mr-2"></i> The Purpose</p>
+                </div>
+                <div class="message-body" style="height: 100%;">
+                  This project implements an Integration Platform that bridges the gap between resident data submission
+                  and official barangay records. By leveraging a REST API, the system automates validation, generates
+                  unique IDs, and provides instant confirmation via SMS/Email gateways.
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h5 class="title is-4"><span class="icon has-text-warning mr-2"><i class="fas fa-users"></i></span>Target
+              Users</h5>
+            <div class="content mt-4">
+              <p><strong><i class="fas fa-user has-text-grey mr-2"></i> Residents:</strong> Individuals submitting
+                registration data.</p>
+              <p><strong><i class="fas fa-user-tie has-text-grey mr-2"></i> Barangay Staff:</strong> Administrators who
+                review, manage, and approve resident status.</p>
+              <p><strong><i class="fas fa-laptop-code has-text-grey mr-2"></i> Developers/External Services:</strong>
+                Systems that consume the API to verify resident identity for other services (e.g., health or relief
+                distribution).</p>
+            </div>
+          </div>
+
+          <h4 class="title is-4 mt-6 mb-5"><span class="icon has-text-primary mr-2"><i
+                class="fas fa-star"></i></span>Key Features and Functionalities</h4>
+
+          <div class="columns is-multiline">
+            <div class="column is-4">
+              <div class="box"
+                style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1); height: 100%;">
+                <h5 class="title is-5 has-text-link"><i class="fas fa-network-wired mr-2"></i>A. API-Based Integration
+                </h5>
+                <ul class="mt-4">
+                  <li class="mb-2"><strong>Automated Data Validation:</strong> The API acts as a gatekeeper, checking if
+                    submitted data is valid before saving it to MySQL.</li>
+                  <li class="mb-2"><strong>Dynamic ID Generation:</strong> Generates a unique Resident Profile ID upon
+                    successful registration, eliminating errors.</li>
+                  <li><strong>State Management:</strong> Tracks resident status (e.g., "Pending," "Approved") managed by
+                    Barangay Staff.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="column is-4">
+              <div class="box"
+                style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1); height: 100%;">
+                <h5 class="title is-5 has-text-info"><i class="fas fa-cogs mr-2"></i>B. Automation & Workflow</h5>
+                <ul class="mt-4">
+                  <li class="mb-2"><strong>Event-Triggered Notifications:</strong> Triggers the Notification Service on
+                    Registration (confirmation) and on Staff Approval (verification).</li>
+                  <li><strong>Third-Party Integration:</strong> Seamless communication with an External SMS/Email API
+                    Gateway (e.g., Twilio or PH-based messaging gateways).</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="column is-4">
+              <div class="box"
+                style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1); height: 100%;">
+                <h5 class="title is-5 has-text-primary"><i class="fas fa-columns mr-2"></i>C. Management Dashboard</h5>
+                <ul class="mt-4">
+                  <li class="mb-2"><strong>Staff Review Interface:</strong> A backend view for staff to see all
+                    "POST-ed" records from the database.</li>
+                  <li><strong>Status Update Mechanism:</strong> A secure endpoint that allows staff to trigger the final
+                    notification workflow once a resident is approved.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates" class="section tab-pane" style="display: none;">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered">Project Updates</h2>
+
+        <div class="content">
+          <h3 class="title is-3">Weekly Updates</h3>
+          <p>Latest updates on project progress...</p>
+
+          <h3 class="title is-3">Milestones</h3>
+          <ul>
+            <li>Milestone 1: Completed</li>
+            <li>Milestone 2: In Progress</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section tab-pane" style="display: none;">
+      <div class="container">
+        <h3 class="title is-2 has-text-centered">System Architecture</h3>
+
+        <div class="content">
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="title is-4 mt-2"><span class="icon has-text-info mr-2"><i
+                  class="fas fa-video"></i></span>Explainer Video on Systems Integration</h3>
+            <figure class="image mt-4">
+              <video controls style="width: 100%; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+                <source src="./Systems Integration and Architecture/bandicam 2026-04-28 00-40-08-625.mp4"
+                  type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </figure>
+          </div>
+
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="title is-4"><span class="icon has-text-primary mr-2"><i class="fas fa-sitemap"></i></span>7.1
+              Architecture Overview</h3>
+            <p>The <strong>Barangay Service Integration Platform</strong> employs a robust <strong>3-Tier
+                Architecture</strong> designed for high modularity and secure data exchange. The system is strategically
+              decoupled into:</p>
+            <ul>
+              <li>A frontend presentation layer</li>
+              <li>A Node.js logic layer</li>
+              <li>A MySQL persistence layer</li>
+            </ul>
+            <p>Security is centrally managed via a <strong>Stateless JWT (JSON Web Token) Authentication Layer</strong>,
+              which safeguards the system's four core service modules.</p>
+          </div>
+
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="title is-4"><span class="icon has-text-link mr-2"><i class="fas fa-cubes"></i></span>7.2 System
+              Components</h3>
+            <div class="content mt-4">
+              <p><strong><i class="fas fa-desktop has-text-grey mr-2"></i> Frontend Client (Presentation
+                  Layer):</strong> A web-based interface that handles user input and displays JSON data. It manages
+                state via localStorage and utilizes an Auth Guard to prevent unauthenticated access to the dashboard.
+              </p>
+              <p><strong><i class="fas fa-shield-alt has-text-grey mr-2"></i> JWT Middleware (Security Layer):</strong>
+                A centralized gatekeeper that validates the <code>Authorization: Bearer &lt;token&gt;</code> header. It
+                ensures that any request to protected endpoints (e.g., <code>PUT /api/certificates/:id</code>) contains
+                a valid digital signature.</p>
+              <p><strong><i class="fas fa-server has-text-grey mr-2"></i> Node.js API Server (Logic Layer):</strong> A
+                RESTful service running on <code>localhost:3000</code>. It processes business logic for:</p>
+              <ul>
+                <li><strong>Resident Management:</strong> CRUD operations for resident profiles.</li>
+                <li><strong>Certificate Processing:</strong> Managing the lifecycle of clearance and residency requests.
+                </li>
+                <li><strong>Event Management:</strong> Handling community program creation and attendee registration.
+                </li>
+                <li><strong>Incident Reporting:</strong> Secure logging of community complaints and blotter reports.
+                </li>
+              </ul>
+              <p><strong><i class="fas fa-database has-text-grey mr-2"></i> MySQL Database (Data Layer):</strong> A
+                relational database that maintains data integrity for six core tables using Foreign Key Constraints.</p>
+            </div>
+          </div>
+
+          <div class="box mb-6" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="title is-4"><span class="icon has-text-success mr-2"><i
+                  class="fas fa-exchange-alt"></i></span>7.3 Data Flow Analysis</h3>
+            <p class="mb-4">The system follows a stateless request-response cycle. Using <strong>Certificate
+                Issuance</strong> as an example:</p>
+            <ol type="1" class="ml-5">
+              <li class="mb-3"><strong>Authentication:</strong> User performs <code>POST /api/auth/login</code>. The
+                server verifies credentials and returns a JWT.</li>
+              <li class="mb-3"><strong>Request:</strong> The Client sends <code>POST /api/certificates/</code> with the
+                JWT in the header and the <code>resident_id</code> in the body.</li>
+              <li class="mb-3"><strong>Authorization:</strong> The JWT Middleware intercepts the request, verifies the
+                token, and passes control to the Certificates Module.</li>
+              <li class="mb-3"><strong>Persistence:</strong> The server executes an <code>INSERT</code> query into the
+                MySQL database.</li>
+              <li class="mb-3"><strong>Response & Notification:</strong> The server returns a <code>201 Created</code>
+                JSON response. Simultaneously, the Nodemailer utility sends an automated confirmation email via the SMTP
+                sandbox.</li>
+            </ol>
+          </div>
+
+          <h3 class="title is-3 mt-6 mb-5"><i class="fas fa-chart-bar mr-3"></i>7.4 System Analysis</h3>
+
+          <div class="columns is-multiline">
+            <div class="column is-12">
+              <article class="message is-info">
+                <div class="message-header">
+                  <p><i class="fas fa-expand-arrows-alt mr-2"></i> 7.4.1 Scalability Considerations</p>
+                </div>
+                <div class="message-body">
+                  <ul class="mt-0">
+                    <li class="mb-2"><strong>Horizontal Scalability:</strong> Because the API is stateless (no session
+                      data is stored on the server), multiple instances of the Node.js server can be deployed to handle
+                      increased traffic without session synchronization issues.</li>
+                    <li><strong>Resource Optimization:</strong> The system utilizes Database Connection Pooling,
+                      allowing the API to handle concurrent requests to the Residents and Events modules efficiently
+                      without exhausting database resources.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="column is-12">
+              <article class="message is-success">
+                <div class="message-header">
+                  <p><i class="fas fa-lock mr-2"></i> 7.4.2 Security Considerations</p>
+                </div>
+                <div class="message-body">
+                  <ul class="mt-0">
+                    <li class="mb-2"><strong>Token-Based Access:</strong> By requiring a Bearer token for all CRUD
+                      operations, the system mitigates unauthorized data manipulation.</li>
+                    <li class="mb-2"><strong>Password Protection:</strong> User credentials are encrypted using bcrypt,
+                      ensuring that even if the database is compromised, raw passwords remain unreadable.</li>
+                    <li><strong>Relational Integrity:</strong> The MySQL schema uses Foreign Keys, preventing orphaned
+                      data.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="column is-12">
+              <article class="message is-warning">
+                <div class="message-header">
+                  <p><i class="fas fa-exclamation-triangle mr-2"></i> 7.4.3 Limitations of the Integration Solution</p>
+                </div>
+                <div class="message-body">
+                  <ul class="mt-0">
+                    <li class="mb-2"><strong>Synchronous Emailing:</strong> The current Nodemailer integration is
+                      synchronous. During high-volume events (e.g., massive event registration), the server response
+                      time may increase as it waits for the SMTP handshake.</li>
+                    <li class="mb-2"><strong>Stateless Revocation:</strong> The system cannot easily revoke a JWT once
+                      issued until it expires. Implementing a "Blacklist" or "Refresh Token" strategy would be necessary
+                      for high-security production environments.</li>
+                    <li><strong>Localhost Dependency:</strong> The current base URL (<code>http://localhost:3000</code>)
+                      is limited to local development; a production deployment would require CORS configuration and
+                      SSL/TLS encryption (HTTPS).</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagrams" class="section tab-pane" style="display: none;">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered">System Diagrams</h2>
+
+        <div class="content">
+          <h3 class="title is-3 mt-5">BPMN: Resident Registration</h3>
+          <figure class="image">
+            <img src="./diagrams/BPMN.png" alt="BPMN Diagram">
+          </figure>
+
+          <h3 class="title is-3 mt-6">Data Flow Diagram</h3>
+          <figure class="image">
+            <img src="./diagrams/dfd.PNG" alt="Data Flow Diagram">
+          </figure>
+
+          <h3 class="title is-3 mt-6">C4 Models</h3>
+
+          <h4 class="title is-4">Level 1: System Context Diagram</h4>
+          <figure class="image">
+            <img src="./diagrams/lvl1.PNG" alt="C4 Level 1 Context Diagram">
+          </figure>
+
+          <h4 class="title is-4 mt-5">Level 2: Container Diagram</h4>
+          <figure class="image">
+            <img src="./diagrams/lvl2.PNG" alt="C4 Level 2 Container Diagram">
+          </figure>
+
+          <h4 class="title is-4 mt-5">Level 3: Component Diagram</h4>
+          <figure class="image">
+            <img src="./diagrams/lvl3.PNG" alt="C4 Level 3 Component Diagram">
+          </figure>
+
+          <h3 class="title is-3 mt-6">Entity Relationship Diagram (ERD)</h3>
+          <figure class="image">
+            <img src="./diagrams/ERD.PNG" alt="Entity Relationship Diagram">
+          </figure>
+
+          <h3 class="title is-3 mt-6">Use Case Diagram</h3>
+          <figure class="image">
+            <img src="./diagrams/UCD.png" alt="Use Case Diagram">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="schema" class="section tab-pane" style="display: none;">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered mb-6">Database Schema</h2>
+        
+        <div class="columns is-multiline">
+          
+          <!-- Certificates Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-primary">
+                  <span class="icon mr-2"><i class="fas fa-file-contract"></i></span> 1. Certificates Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">This table tracks requests for various barangay or local certificates.</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>resident_id</strong></td><td>Foreign Key (Integer) - Links to Residents</td></tr>
+                      <tr><td><strong>certificate_type</strong></td><td>String (Varchar)</td></tr>
+                      <tr><td><strong>purpose</strong></td><td>Text</td></tr>
+                      <tr><td><strong>status</strong></td><td>Enum ('Pending', 'Approved', 'Rejected') - Defaults to 'Pending'</td></tr>
+                      <tr><td><strong>created_at</strong></td><td>Timestamp</td></tr>
+                      <tr><td><strong>updated_at</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Events Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-info">
+                  <span class="icon mr-2"><i class="fas fa-calendar-alt"></i></span> 2. Events Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">This table stores details about scheduled activities or programs.</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>event_name</strong></td><td>String (Varchar)</td></tr>
+                      <tr><td><strong>event_date</strong></td><td>Datetime</td></tr>
+                      <tr><td><strong>description</strong></td><td>Text (Nullable)</td></tr>
+                      <tr><td><strong>created_at</strong></td><td>Timestamp</td></tr>
+                      <tr><td><strong>updated_at</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event Registrations Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-success">
+                  <span class="icon mr-2"><i class="fas fa-ticket-alt"></i></span> 3. Event Registrations Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">Junction table tracking which residents signed up for which events.</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>event_id</strong></td><td>Foreign Key (Integer) - Links to Events</td></tr>
+                      <tr><td><strong>resident_id</strong></td><td>Foreign Key (Integer) - Links to Residents</td></tr>
+                      <tr><td><strong>registration_date</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Incidents Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-danger">
+                  <span class="icon mr-2"><i class="fas fa-exclamation-circle"></i></span> 4. Incidents Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">This table logs reports or complaints filed within the community.</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>resident_id</strong></td><td>Foreign Key (Integer) - Links to Residents</td></tr>
+                      <tr><td><strong>incident_type</strong></td><td>String</td></tr>
+                      <tr><td><strong>description</strong></td><td>Text</td></tr>
+                      <tr><td><strong>location</strong></td><td>String</td></tr>
+                      <tr><td><strong>date_of_incident</strong></td><td>Datetime</td></tr>
+                      <tr><td><strong>status</strong></td><td>String</td></tr>
+                      <tr><td><strong>created_at</strong></td><td>Timestamp</td></tr>
+                      <tr><td><strong>updated_at</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Residents Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-warning">
+                  <span class="icon mr-2"><i class="fas fa-users"></i></span> 5. Residents Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">Core table storing the personal information of community members.</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>first_name</strong></td><td>String</td></tr>
+                      <tr><td><strong>last_name</strong></td><td>String</td></tr>
+                      <tr><td><strong>birth_date</strong></td><td>Date</td></tr>
+                      <tr><td><strong>gender</strong></td><td>String</td></tr>
+                      <tr><td><strong>address</strong></td><td>String</td></tr>
+                      <tr><td><strong>contact_number</strong></td><td>String</td></tr>
+                      <tr><td><strong>email</strong></td><td>String</td></tr>
+                      <tr><td><strong>status</strong></td><td>String (e.g., 'Active')</td></tr>
+                      <tr><td><strong>created_at</strong></td><td>Timestamp</td></tr>
+                      <tr><td><strong>updated_at</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Users Table -->
+          <div class="column is-6">
+            <div class="card h-100" style="height: 100%; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.02);">
+              <header class="card-header">
+                <p class="card-header-title has-text-link">
+                  <span class="icon mr-2"><i class="fas fa-user-shield"></i></span> 6. Users Table
+                </p>
+              </header>
+              <div class="card-content">
+                <p class="subtitle is-6 mb-4">Manages system access, credentials, and user roles (like administrators).</p>
+                <div class="table-container">
+                  <table class="table is-bordered is-striped is-narrow is-hoverable is-fullwidth" style="background-color: transparent;">
+                    <thead>
+                      <tr><th>Field</th><th>Type / Details</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>id</strong></td><td>Primary Key (Integer, Auto-increment)</td></tr>
+                      <tr><td><strong>full_name</strong></td><td>String</td></tr>
+                      <tr><td><strong>username</strong></td><td>String</td></tr>
+                      <tr><td><strong>email</strong></td><td>String</td></tr>
+                      <tr><td><strong>password</strong></td><td>String (Hashed value for security)</td></tr>
+                      <tr><td><strong>role</strong></td><td>String (e.g., 'admin')</td></tr>
+                      <tr><td><strong>resident_id</strong></td><td>Foreign Key (Integer, Nullable) - Links to Residents</td></tr>
+                      <tr><td><strong>created_at</strong></td><td>Timestamp</td></tr>
+                      <tr><td><strong>updated_at</strong></td><td>Timestamp</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="content has-text-centered">
+        <p>&copy; 2026 Cloud Boys. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    $(document).ready(function () {
+      // Tab switching logic
+      $(".sidebar-item").click(function (e) {
+        e.preventDefault();
+
+        var target = $(this).attr("href");
+
+        if (target.startsWith("#")) {
+          // Update sidebar active state
+          $(".sidebar-item").removeClass("is-active");
+          $(this).addClass("is-active");
+
+          // Hide all sections and show target
+          $(".tab-pane").hide();
+          $(target).fadeIn(300);
+
+          // Scroll to top when switching tabs
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
